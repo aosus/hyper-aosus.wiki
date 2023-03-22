@@ -1,3 +1,4 @@
 # Services
-## Synapse
-## Mautrix-Telegram
+- synapse
+- mautrix-telegram
+- matrix-hookshot(needs to be removed)
