@@ -1,3 +1,16 @@
+## Discord
+
+### CDN redirect
+normally bridges just re-upload content to matrix for bridging.
+However, this massively increases storage costs, and should be avoided as much as possible.
+Luckily it's avoidable in the discord bridge.
+
+Since the CDN links for discord images is public, we can just directly load images from it.
+It's not very simple, but through a trick explained [here](https://docs.mau.fi/bridges/go/discord/direct-media.html#proxy-in-reverse-proxy), a few Caddy settings to proxy images from discord are enough.
+
+Yes It's still going to cost us bandwidth, but most importantly no storage costs. 
+Besides when bandwidth gets expensive for some reason, we can do it on the Cloudflare level, however the entire Matrix server needs to be behind Cloudflare for it to work.
+
 ## Aosus Telegram groups custom settings
 
 ### change from username to MXID
