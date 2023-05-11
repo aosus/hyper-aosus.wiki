@@ -11,6 +11,10 @@ It's not very simple, but through a trick explained [here](https://docs.mau.fi/b
 Yes It's still going to cost us bandwidth, but most importantly no storage costs. 
 Besides when bandwidth gets expensive for some reason, we can do it on the Cloudflare level, however the entire Matrix server needs to be behind Cloudflare for it to work.
 
+## Webhook setup
+go to the integration page, and create a webhook for each channel.
+It should have the same profile pic and name.
+
 ## Aosus Telegram groups custom settings
 
 ### change from username to MXID
