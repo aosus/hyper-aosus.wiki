@@ -1,5 +1,33 @@
 ## Discord
 
+### Bot setup
+so the bridge supports multiple authorization methods, user bot and an oauth token.
+I choose to use a bot account, so the bot status can reflect the bridge's status.
+If the bridge is down, the bot will be too.
+
+### Create a bot on https://discord.com/developers/applications
+just create a new “application”, fill some details and head down to the bot section.
+Enable all permissions under the Privileged Gateway Intents section.
+Turn public bot off, it's only meant for Aosus.
+
+### add bot to aosus server
+Adding a bot to a discord server is a bit complex.
+Copy the Application ID listed in the General Information page.
+And then use this link with the Bot's ID
+`https://discord.com/api/oauth2/authorize?client_id=xxxxx&permissions=0&scope=bot`
+
+### create relay for normal users
+this bridge is mainly to be used as a puppeting bridge.
+After setting up a room bridge "!discord bridge <room id>" (room ID can be copied from the URL, or there should be a copy ID option if you enabled discords dev mode).
+
+And now let's create the relay
+`!discord set-relay --create <name>`
+
+
+### discord login
+from the aosus admin account create a new direct chat with the bot and write `login-token bot <token>`
+the token should be in the bot section.
+
 ### CDN redirect
 normally bridges just re-upload content to matrix for bridging.
 However, this massively increases storage costs, and should be avoided as much as possible.
@@ -10,10 +38,6 @@ It's not very simple, but through a trick explained [here](https://docs.mau.fi/b
 
 Yes It's still going to cost us bandwidth, but most importantly no storage costs. 
 Besides when bandwidth gets expensive for some reason, we can do it on the Cloudflare level, however the entire Matrix server needs to be behind Cloudflare for it to work.
-
-## Webhook setup
-go to the integration page, and create a webhook for each channel.
-It should have the same profile pic and name.
 
 ## Aosus Telegram groups custom settings
 
