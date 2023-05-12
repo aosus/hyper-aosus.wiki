@@ -46,17 +46,17 @@ Besides when bandwidth gets expensive for some reason, we can do it on the Cloud
 To prevent spoofing by using multiple servers or changing used names.  
 We will expose the full MXID, so it can't be faked.  
   
-Here is the command used in the room to use MXIDs instead of usernames or display names.
+Here is the command used in the room to use MXIDs along with display names, to prevent impersonation, and still make it easy to identify cross-platform users.
 
 ```
-!tg config set message_formats m.text: "<pre>$sender_mxid:</pre>  $message"
-m.file: "<pre>$sender_mxid:</pre> ارسل ملف  $message"
-m.image: "<pre>$sender_mxid:</pre> ارسل صورة:  $message"
-m.audio: "<pre>$sender_mxid:</pre> ارسل ملف صوتي:  $message"
-m.video: "<pre>$sender_mxid:</pre> ارسل مقطع مرئي:  $message"
-m.location: "<pre>$sender_mxid:</pre> ارسل موقع جيوغرافي:  $message"
-m.notice: "<pre>$sender_mxid:</pre>: $message"
-m.emote: "* <pre>$sender_mxid:</pre> $message"
+!tg config set message_formats m.text: "<pre>$sender_displayname/$sender_mxid</pre>  $message"
+m.file: "<pre>$sender_displayname/$sender_mxid:</pre> ارسل ملف  $message"
+m.image: "<pre>$sender_displayname/$sender_mxid:</pre> ارسل صورة:  $message"
+m.audio: "<pre>$sender_displayname/$sender_mxid</pre> ارسل ملف صوتي:  $message"
+m.video: "<pre>$sender_displayname/$sender_mxid</pre> ارسل مقطع مرئي:  $message"
+m.location: "<pre>$sender_displayname/$sender_mxid</pre> ارسل موقع جيوغرافي:  $message"
+m.notice: "<pre>$sender_displayname/$sender_mxid</pre>: $message"
+m.emote: "* <pre>$sender_displayname/$sender_mxid</pre> $message"
 ```
 
 ### mute join, leave and name change events
