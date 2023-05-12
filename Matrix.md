@@ -29,6 +29,7 @@ from the aosus admin account create a new direct chat with the bot and write `lo
 the token should be in the bot section.
 
 ### CDN redirect
+**this doesn't seem to work**
 normally bridges just re-upload content to matrix for bridging.
 However, this massively increases storage costs, and should be avoided as much as possible.
 Luckily it's avoidable in the discord bridge.
