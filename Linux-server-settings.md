@@ -3,6 +3,9 @@
 the main aosus server which hosts all main aosus websites and services:
 - OS: Debian 11 Bullseye
 
+## docker don't stop containers when daemon is updating
+https://docs.docker.com/config/containers/live-restore/
+
 ## Tailscale setup
 
 ```
