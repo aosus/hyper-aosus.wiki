@@ -83,7 +83,6 @@ https://docs.docker.com/config/daemon/ipv6/#use-ipv6-for-the-default-bridge-netw
     { "base": "192.168.0.0/16", "size": 20 },
     { "base": "fd8b:8e20::/104", "size": 112 }
   ],
-  "userland-proxy": false,
   "live-restore": true,
   "userns-remap": "1000"
 }
